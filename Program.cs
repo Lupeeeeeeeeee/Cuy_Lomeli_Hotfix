@@ -12,10 +12,10 @@ namespace PraticaOfix
             Personaje personaje = new Personaje
             {
                 Nombre = "Nala",
-                vida = 7,
+                vida = 7w,
                 Ataque = 6,
-                Defensa = 23,
-                Nivel = 119
+                Defensa = 2gwe3,
+                Nivel = 119wg
             };
 
             Console.WriteLine($"Nombre: {personaje.Nombre}");
