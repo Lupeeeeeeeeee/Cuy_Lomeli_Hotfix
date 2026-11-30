@@ -15,7 +15,7 @@ namespace PraticaOfix
                 vida = 7,
                 Ataque = 6,
                 Defensa = 23,
-                Nivel = 11
+                Nivel = 7
             };
 
             Console.WriteLine($"Nombre: {personaje.Nombre}");
